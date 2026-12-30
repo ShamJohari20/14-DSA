@@ -1,3 +1,5 @@
+import java.util.Scanner;
+
 public class CountDivisors {
 
     public static int countDivisors(int n) {
@@ -17,7 +19,8 @@ public class CountDivisors {
     }
 
     public static void main(String[] args) {
-        int n = 12;
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
         System.out.println(countDivisors(n));
     }
 }
